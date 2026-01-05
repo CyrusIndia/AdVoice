@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">AdVoice</string>
+    <string name="generating_audio">Generating original audio...</string>
+    <string name="tts_error">TTS Error</string>
+    <string name="ready_looped_audio">Ready: 45s Looped Audio</string>
+    <string name="conversion_failed">Conversion Failed: %s</string>
+    <string name="connecting_to">Connecting to %s...</string>
+    <string name="upload_failed">Upload Failed</string>
+    <string name="upload_success">Success: %s uploaded</string>
+    <string name="ready">Ready.</string>
+    <string name="searching_device">Searching for device...</string>
+    <string name="connected_uploading">Connected! Uploading...</string>
+    <string name="connection_cancelled">Connection cancelled or timeout.</string>
+    <string name="bind_failed">Bind Failed: %s</string>
+    <string name="connection_setup_failed">Connection Setup Failed: %s</string>
+    <string name="upload_init_failed">Upload Init Failed: %s</string>
+    <string name="upload_dialog_title">Upload to Device</string>
+    <string name="enter_ssid_hint">Enter Device SSID</string>
+    <string name="connect_button">Connect &amp; Upload</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="please_generate_audio">Please generate audio first!</string>
+    <string name="help_title">How to Use</string>
+    <string name="help_message">1. Enter the text you want to convert to audio, it can be in any Indian Language and English.\n2. Select a voice slot (1-8).\n3. Click \'Convert to sound\'.\n4. Preview the audio using \'Play\'.\n5. Use \'Save to Downloads\' to save the file locally.\n6. Use \'Upload to Device\' to upload to the Device (ensure you are connected to its WiFi).</string>
+    <string name="close">Close</string>
+</resources>
